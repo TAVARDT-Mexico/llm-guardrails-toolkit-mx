@@ -97,4 +97,4 @@ Distribuido bajo la Licencia MIT. Consulte [LICENSE](LICENSE) para más detalles
 
 ***
 
-© 2026 TAVARDT. Todos los derechos reservados.
+© 2027 TAVARDT. Todos los derechos reservados.
